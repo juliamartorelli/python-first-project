@@ -1,7 +1,6 @@
 import pandas as pd
 import matplotlib.pyplot as plt
 
-# Importa as funções analíticas de cada arquivo de pergunta
 from pergunta1 import analisar_p1
 from pergunta2 import analisar_p2
 from pergunta3 import analisar_p3
